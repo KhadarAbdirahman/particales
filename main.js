@@ -1,9 +1,14 @@
 // 
 const products = [
-  { name: "Apple", price: "$1", image: "Apple.jpg" },
-  { name: "Banana", price: "$3", image: "Banana.jpg" },
-  { name: "Orange", price: "$6", image: "Orange.jpg" },
-  { name: "Mango", price: "$4", image: "Mango.jpg" },
+  { name: "bakery", price: "$3", image: "bakery.jpg" },
+  { name: "burger", price: "$7", image: "burger.jpg" },
+  { name: "pasto", price: "$5", image: "pasto.jpg" },
+  { name: "pizza", price: "$4", image: "pizza.jpg" },
+  { name: "wellnes", price: "$4", image: "wellnes.jpg" },
+  { name: "shokoshoko", price: "$4", image: "shokoshoko.jpg" },
+  { name: "veg", price: "$4", image: "veg.jpg" },
+  { name: "bancake", price: "$4", image: "bancake.jpg" },
+  { name: "shawrma", price: "$4", image: "shawrma.jpg" },
 ];
 
 // Function alaabta soo bandhigaysa
